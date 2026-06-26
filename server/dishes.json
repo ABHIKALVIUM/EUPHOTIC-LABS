@@ -1,0 +1,50 @@
+[
+  {
+    "dishId": "a1b2c3d4-0001-0000-0000-000000000001",
+    "dishName": "Margherita Pizza",
+    "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400",
+    "isPublished": true
+  },
+  {
+    "dishId": "a1b2c3d4-0002-0000-0000-000000000002",
+    "dishName": "Spaghetti Carbonara",
+    "imageUrl": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400",
+    "isPublished": true
+  },
+  {
+    "dishId": "a1b2c3d4-0003-0000-0000-000000000003",
+    "dishName": "Caesar Salad",
+    "imageUrl": "https://images.unsplash.com/photo-1546793665-c74683f339c1?w=400",
+    "isPublished": false
+  },
+  {
+    "dishId": "a1b2c3d4-0004-0000-0000-000000000004",
+    "dishName": "Beef Tacos",
+    "imageUrl": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400",
+    "isPublished": true
+  },
+  {
+    "dishId": "a1b2c3d4-0005-0000-0000-000000000005",
+    "dishName": "Chicken Tikka Masala",
+    "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400",
+    "isPublished": true
+  },
+  {
+    "dishId": "a1b2c3d4-0006-0000-0000-000000000006",
+    "dishName": "Pad Thai",
+    "imageUrl": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=400",
+    "isPublished": false
+  },
+  {
+    "dishId": "a1b2c3d4-0007-0000-0000-000000000007",
+    "dishName": "Sushi Platter",
+    "imageUrl": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400",
+    "isPublished": true
+  },
+  {
+    "dishId": "a1b2c3d4-0008-0000-0000-000000000008",
+    "dishName": "Greek Moussaka",
+    "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400",
+    "isPublished": true
+  }
+]
